@@ -5,7 +5,6 @@ from pathlib import Path
 
 import numpy as np
 import streamlit as st
-import tensorflow as tf
 import torch
 from tensorflow.keras.preprocessing.sequence import pad_sequences
 from transformers import AutoTokenizer, AutoModelForSequenceClassification
