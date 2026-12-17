@@ -24,7 +24,9 @@ def load_model():
 try:
     model = load_model()
 except Exception as e:
-    st.error(f"Could not load the trained model: {e}")
+    st.error(f"Error type: {type(e).__name__}")
+    st.error(f"Full error: {repr(e)}")
+    st.exception(e)
     st.stop()
 
 st.title("📡 Telco Customer Churn Prediction")
